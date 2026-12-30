@@ -1,18 +1,16 @@
-# Literature Review
+## Literature Review
 
-## Research Radar – AI-Assisted Research Gap Discovery and Literature Analysis Platform
+The Research Radar project is based on the study of existing research works related to research gap identification, scientific literature analysis, Large Language Models, and AI-assisted research idea generation.
 
-This folder contains the literature survey, research paper analysis, comparison of existing research methodologies, and research paper references related to the proposed Research Radar project.
+The following research papers were referred to during the development of this project:
 
-The literature review helps to understand existing research approaches, identify their limitations, analyze research gaps, and explore opportunities for future research.
-
-## Contents
-
-- **Literature Survey:** Study and analysis of existing research papers.
-- **Research Paper Comparison:** Comparison of different research methods, techniques, and approaches.
-- **Research Paper Links:** References and links to related research publications.
-- **Research Gap Analysis:** Identification of limitations in existing research and potential areas for improvement.
-
-## Purpose
-
-The main purpose of this literature review is to provide a foundation for developing the Research Radar platform by studying existing research methodologies and identifying potential research gaps using AI-assisted analysis.
+1. Salem et al. (2025) – GAPMAP: Mapping Scientific Knowledge Gaps in Biomedical Literature Using Large Language Models.
+2. Al Azher et al. (2025) – FutureGen: A RAG-based Approach to Generate the Future Work of Scientific Article.
+3. Bibal et al. (2024) – RecSOI: Recommending Research Directions Using Statements of Ignorance.
+4. Al Azher et al. (2024) – LimTopic: LLM-based Topic Modeling and Text Summarization for Analyzing Scientific Articles Limitations.
+5. Abd-Alrazaq et al. (2024) – Machine Learning-Based Approach for Identifying Research Gaps: COVID-19 as a Case Study.
+6. Boguslav et al. (2023) – Creating an Ignorance-base: Exploring Known Unknowns in the Scientific Literature.
+7. Baek et al. (2025) – ResearchAgent: Iterative Research Idea Generation over Scientific Literature with Large Language Models.
+8. Si, Yang and Hashimoto (2024) – Can LLMs Generate Novel Research Ideas? A Large-Scale Human Study with 100+ NLP Researchers.
+9. Luo et al. (2025) – LLM4SR: A Survey on Large Language Models for Scientific Research.
+10. Lu et al. (2024) – The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery.
