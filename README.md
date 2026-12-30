@@ -1,4 +1,4 @@
-# Research Radar – AI-Assisted Research Gap Discovery and Literature Analysis Platform
+# Research Radar – Gap Discovery and Literature Analysis Platform
 
 ## 1. Project Overview
 
