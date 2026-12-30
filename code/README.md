@@ -1,12 +1,16 @@
-# Source Code
+# Research Radar – AI-Assisted Research Gap Discovery and Literature Analysis Platform
 
-## Research Radar – AI-Assisted Research Gap Discovery and Literature Analysis Platform
+## Overview
 
-### Overview
+Research Radar is an AI-assisted research gap discovery and literature analysis platform designed to help researchers analyze academic papers, compare research findings, and identify potential research gaps using Artificial Intelligence and Natural Language Processing techniques.
 
-This folder contains the source code of the Research Radar project. The system is designed to assist researchers in analyzing research papers, performing literature analysis, and identifying potential research gaps using AI-assisted techniques.
+## Live Demo
 
-### Project Components
+🚀 **[Click Here to Access Research Radar](YOUR_LIVE_DEMO_URL)**
+
+*Note: The live demo link will be updated after deployment.*
+
+## Project Components
 
 1. **Frontend Module** – Provides the user interface.
 2. **Backend Module** – Handles application processing and logic.
@@ -15,27 +19,71 @@ This folder contains the source code of the Research Radar project. The system i
 5. **Literature Analysis** – Supports analysis and comparison of research papers.
 6. **Research Gap Identification** – Helps identify potential unexplored research areas.
 
-### Technologies Used
+## Technologies Used
 
 - Python
 - Artificial Intelligence
 - Machine Learning
-- Natural Language Processing
-- Relevant Python Libraries
+- Natural Language Processing (NLP)
+- Streamlit
+- PDF Processing Libraries
 
-### Project Workflow
+## Project Workflow
 
-1. Input research papers or research-related documents.
-2. Process and extract relevant information.
-3. Analyze the research content.
+1. Upload research papers or research-related documents.
+2. Extract relevant information from PDF documents.
+3. Analyze research content using AI and NLP techniques.
 4. Compare research findings and methodologies.
 5. Identify potential research gaps.
-6. Generate research insights.
+6. Generate research insights and reports.
 
-### Execution Instructions
+## Project Structure
 
-For installation and execution instructions, refer to the main `README.md` file.
+```text
+Research-Radar/
+│
+├── modules/
+├── data/
+├── reports/
+├── app.py
+├── README.md
+├── requirements.txt
+└── .gitignore
+```
 
-### Note
+## Installation and Execution
 
-The source code is organized into modules to support development, testing, maintenance, and future enhancements.
+### 1. Clone the Repository
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+cd Research-Radar
+```
+
+### 2. Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 3. Run the Application
+
+```bash
+streamlit run app.py
+```
+
+## Expected Outcomes
+
+- Simplifies research paper analysis.
+- Helps compare multiple research papers.
+- Supports literature review.
+- Identifies potential research gaps.
+- Helps researchers explore new research directions.
+
+## Author
+
+Research Radar – Final Year Academic Project
+
+## License
+
+This project is developed for academic and educational purposes.
