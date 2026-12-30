@@ -1,132 +1,135 @@
-# Research Radar – Gap Discovery and Literature Analysis Platform
+# Research Radar
 
-## 1. Project Overview
+### AI-Powered Research Paper Comparison and Research Gap Detection System Using NLP
 
-Research Radar is an AI-assisted research gap discovery and literature analysis platform developed using Python. The platform helps researchers discover scholarly papers, analyse research documents, identify potential research gaps, compare research papers and generate analysis reports.
+Research Radar is an AI-powered web application that analyzes and compares multiple research papers within a selected research area. It extracts important information, identifies potential research gaps, analyzes research limitations, and provides future research recommendations to support literature review and research discovery.
 
-It provides an interactive web interface to support academic research and literature analysis.
+## Live Demo
 
-## 2. Objectives
+[🚀 Research Radar – Live Application](YOUR_STREAMLIT_DEPLOYMENT_URL)
 
-- Discover scholarly research papers based on research topics.
-- Analyse multiple research papers in PDF format.
-- Identify potential research gaps from research literature.
-- Compare research papers using text similarity techniques.
-- Detect duplicate research papers.
-- Generate downloadable PDF analysis reports.
-- Maintain research analysis history.
+## Features
 
-## 3. Modules
+- Upload multiple research paper PDF files.
+- Extract research paper content.
+- Analyze research objectives, methodology, findings, and limitations.
+- Compare multiple research papers.
+- Identify potential research gaps.
+- Analyze research topics using NLP techniques.
+- Generate future research recommendations.
+- Display research analysis results.
+- Support literature review and research discovery.
 
-### 3.1 Overview
-Displays project information, analysed papers, candidate research gaps, research topics and recent analysis history.
+## Research Areas
 
-### 3.2 Research Paper Search
-Searches scholarly publications using research topics and publication year ranges through the Crossref API.
+- Natural Language Processing (NLP)
+- Generative AI
+- Artificial Intelligence and Machine Learning
+- Computer Vision
+- Cybersecurity
+- Cloud Computing
 
-### 3.3 Multi-PDF Gap Analysis
-Allows users to upload multiple research papers in PDF format, extract document text and identify potential limitations and future research directions.
-
-### 3.4 Paper Similarity and Comparison
-Compares research papers using TF-IDF and cosine similarity techniques.
-
-### 3.5 Duplicate Detection
-Identifies exact duplicate files using SHA-256 hashing and potential duplicate titles using filename similarity.
-
-### 3.6 Reports and History
-Maintains previously analysed research papers and generates downloadable PDF analysis reports.
-
-### 3.7 Methodology
-Explains the research paper discovery, PDF processing, candidate gap identification, similarity analysis and recommendation techniques.
-
-## 4. Technologies Used
+## Technologies Used
 
 - Python
 - Streamlit
-- Pandas
-- Crossref REST API
-- PyMuPDF
-- TF-IDF
-- Cosine Similarity
-- SHA-256 Hashing
+- Natural Language Processing (NLP)
+- Machine Learning
+- PDF Text Extraction
+- Text Processing and Analysis
 - SQLite Database
 
-## 5. Repository Structure
+## Project Structure
 
 ```text
-Research-Radar/
+Research_Radar_4th_Year_Project/
 │
-├── literature_review/
-│   └── README.md
+├── .venv/
 │
-├── code/
-│   ├── research radar gap finding system.py
-│   └── research_radar/
+├── research_radar/
 │
-├── report/
-│   └── README.md
+├── .gitignore
 │
-├── ppt/
-│   └── README.md
+├── app.py
 │
-├── dataset_links/
-│   └── README.md
+├── README.md
 │
 ├── requirements.txt
 │
-└── README.md
+├── research_radar.db
+│
+└── run_windows.bat
 ```
 
-## 6. Installation and Setup
+## Run Locally
 
-1. Install Python on your system.
-2. Clone the GitHub repository.
-3. Open the project directory.
-4. Install the required dependencies.
+1. Clone the repository:
+
+   ```bash
+   git clone YOUR_GITHUB_REPOSITORY_URL
+   ```
+
+2. Open the project folder:
+
+   ```bash
+   cd Research_Radar_4th_Year_Project
+   ```
+
+3. Create a virtual environment:
+
+   ```bash
+   py -3.12 -m venv .venv
+   ```
+
+4. Activate the virtual environment:
+
+   ```bash
+   .venv\Scripts\activate
+   ```
+
+5. Install dependencies:
+
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+6. Run the application:
+
+   ```bash
+   streamlit run app.py
+   ```
+
+### Windows Quick Start
+
+You can also start the application using the Windows batch file:
 
 ```bash
-pip install -r requirements.txt
+run_windows.bat
 ```
 
-## 7. How to Run
+## Working Process
 
-Start the Streamlit application using:
+1. Upload multiple research paper PDFs.
+2. Extract the content from uploaded research papers.
+3. Analyze the extracted research information.
+4. Compare research papers based on their content.
+5. Identify potential research gaps and limitations.
+6. Generate future research recommendations.
+7. Display research analysis results.
 
-```bash
-streamlit run "research radar gap finding system.py"
-```
+## Expected Outcome
 
-Ensure that the required `research_radar` supporting modules are available in the project directory.
+Research Radar helps students and researchers analyze existing research papers, compare research findings, identify unexplored research areas, and discover potential directions for future research.
 
-## 8. Expected Results
+## Project Links
 
-- Scholarly research paper search results.
-- Research paper information and extracted text.
-- Potential research gap identification.
-- Research paper similarity comparison.
-- Duplicate paper detection.
-- Downloadable PDF analysis reports.
-- Research analysis history.
+- **Live Application:** [Research Radar – Live Demo](YOUR_STREAMLIT_DEPLOYMENT_URL)
+- **GitHub Repository:** [Research Radar – GitHub](YOUR_GITHUB_REPOSITORY_URL)
 
-## 9. Limitations
+## Author
 
-- Scanned PDF documents may require OCR.
-- Some research gaps may not be identified automatically.
-- Candidate research gaps require human verification.
-- Similarity scores do not establish identical research contributions.
-- Recommendations should be validated by researchers.
+**Vineela Peram**
 
-## 10. Conclusion
+B.Tech – Artificial Intelligence and Machine Learning (AIML)
 
-Research Radar provides an interactive platform for scholarly paper discovery, literature analysis, potential research gap identification, paper comparison and report generation. It supports researchers in understanding existing research and exploring possible future research directions.
-
-## 11. Team Members
-1. P.Vineela
-2. M.Madhurima
-3. A.Anusha
-4. G.John mark
-5. N. Vijay Kumar
-
-## 12. Project Repository
-
-GitHub Repository: https://github.com/23kq1a6179aiml-ui/-r23_b_12_research-radar-gap-finding-system-
+PACE Institute of Technology and Sciences
