@@ -121,11 +121,11 @@ Ensure that the required `research_radar` supporting modules are available in th
 Research Radar provides an interactive platform for scholarly paper discovery, literature analysis, potential research gap identification, paper comparison and report generation. It supports researchers in understanding existing research and exploring possible future research directions.
 
 ## 11. Team Members
-P.Vineela
-M.Madhurima
-A.Anusha
-G.John mark
-N. Vijay Kumar
+1. P.Vineela
+2. M.Madhurima
+3. A.Anusha
+4. G.John mark
+5. N. Vijay Kumar
 
 ## 12. Project Repository
 
