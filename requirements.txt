@@ -1,0 +1,4 @@
+# Python project dependencies
+# Add the actual package names and versions used by Research Radar.
+# Example format:
+# package-name==version
