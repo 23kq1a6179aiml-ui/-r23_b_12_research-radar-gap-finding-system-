@@ -6,7 +6,7 @@ Research Radar is an AI-powered web application that analyzes and compares multi
 
 ## Live Demo
 
-https://research-radar-gap-finding-system.streamlit.app
+[Click Here to View Research Radar – Gap Finding System](https://research-radar-gap-finding-system.streamlit.app/)
 
 ## Features
 
@@ -123,8 +123,8 @@ Research Radar helps students and researchers analyze existing research papers, 
 
 ## Project Links
 
-- **Live Application:** [Research Radar – Live Demo](YOUR_STREAMLIT_DEPLOYMENT_URL)
-- **GitHub Repository:** [Research Radar – GitHub](YOUR_GITHUB_REPOSITORY_URL)
+- **Live Application:** [Research Radar – Live Demo](https://research-radar-gap-finding-system.streamlit.app)
+- **GitHub Repository:** [Research Radar – GitHub](https://github.com/23kq1a6179aiml-ui/-r23_b_12_research-radar-gap-finding-system-)
 
 ## Author
 
